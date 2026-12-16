@@ -1,6 +1,6 @@
 # Predicting High-Quality Portuguese White Wine Using Physicochemical Properties
 
-**Author:** Brisa Menautt  
+**Brisa Menautt**  
 **Course:** DATA 201 — Final Project: Models in Practice  
 **Date:** December 14, 2026  
 
